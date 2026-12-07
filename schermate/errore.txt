@@ -1,0 +1,11 @@
+Pagina: woocommerce
+System.Collections.Generic.KeyNotFoundException: The given key 'titolo_componenti' was not present in the dictionary.
+   at System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   at TDVexa.PaginaImpostazioni.Anteprima()
+   at TDVexa.PaginaImpostazioni.Mostra(JsonNode v)
+   at TDVexa.PaginaImpostazioni.Carica()
+   at TDVexa.Pagina.Prova(Func`1 cosa)
+   at TDVexa.Finestra.Mostra(Pagina pagina, String dest, String etichetta)
+   at TDVexa.Finestra.Apri(String dest, String etichetta)
+   at TDVexa.Giro.Tutto(String utente, String password, String indirizzo)
+   at TDVexa.Giro.<>c__DisplayClass4_0.<<Esegui>b__1>d.MoveNext()
